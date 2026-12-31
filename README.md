@@ -142,9 +142,3 @@ Make sure to set the following environment variables in your `.env` file or Dock
 ## License
 
 MIT License
-
----
-
-## Author
-
-Maintained by [hieuvm2911] 
